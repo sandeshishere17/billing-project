@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bill.css">
+    <title>BILL </title>
+</head>
+<body>
+    <div>
+        <div>
+            <label for="">item name :</label>
+            <input id= "name" type="text">
+        </div>
+        <div>
+            <label for="">item price :</label>
+            <input id= "num" type="number">
+            
+        </div>
+        <div>
+            <label>quantity :</label>
+            <input id="quantity" type="number">
+
+        </div>
+        <hr>
+        <div>
+            <button onclick="sum()"  >total price</button>
+            <button onclick ="addnewitem()">add item</button>
+             <button onclick="display()"     >DISPLAY</button>
+
+        </div>
+        <div id = "bill"></div>
+
+     
+
+    </div>
+    <hr>
+    <div id = billres >
+        <h2>bill</h2>
+        <p id ="itemname"></p>
+
+        <p id='totalprices'></p>
+        <button onclick="clearbill()"     >clear bill</button>
+        <button id="print"     >print bill</button>
+
+    </div>
+     <script src="billgen.js"></script>
+</body>
+</html>
